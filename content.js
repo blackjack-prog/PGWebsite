@@ -8,21 +8,21 @@
 //  🏠  PG BASIC INFO
 // ─────────────────────────────────────────────
 export const PG_INFO = {
-  name: "Serenity Stays",
+  name: "C-Scheme Girls PG ",
   tagline: "Your Home, Elevated.",
-  subTagline: "Premium PG accommodation crafted for students & working professionals.",
-  established: "2019",
-  phone: "+91 98765 43210",
-  whatsapp: "919876543210",          // country code + number, no spaces or +
-  email: "hello@serenitystays.in",
-  address: "42, Baner Road, Near Symbiosis College, Baner, Pune – 411045",
+  subTagline: "Budget Friendly PG accommodation for students & working professionals.",
+  established: "2007",
+  phone: "+91 9928039710",
+  whatsapp: "91 9928039710",          // country code + number, no spaces or +
+  email: "no email ",
+  address: "17 ,Sangram Colony ,Mahaveer Marg ,C- Scheme , Jaipur",
   mapEmbedUrl:
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.7!2d73.7868!3d18.5535!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDMzJzEyLjYiTiA3M8KwNDcnMTIuNSJF!5e0!3m2!1sen!2sin!4v1234567890",
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3557.7362333218525!2d75.81005107543945!3d26.911864976647575!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db7aa79053d7d%3A0x440e174bb59515c!2sDivine%20Lotus%20Healing%20Jaipur!5e0!3m2!1sen!2sin!4v1778180076779!5m2!1sen!2sin",
   // ↑ Replace this with your actual Google Maps embed URL
   // Go to Google Maps → Share → Embed a map → Copy the src URL
   social: {
-    instagram: "https://instagram.com/serenitystays",
-    facebook: "https://facebook.com/serenitystays",
+    instagram: "no insta ",
+    facebook: "no facebook ",
     youtube: "",   // leave empty to hide
     twitter: "",   // leave empty to hide
   },
